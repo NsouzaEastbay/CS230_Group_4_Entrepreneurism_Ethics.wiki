@@ -4,4 +4,4 @@
 
 [Ethics Policy](https://github.com/NsouzaEastbay/CS230_Group_4_Entrepreneurism_Ethics/wiki/Ethics-Policy)
 
-[Youtube Policy](https://github.com/NsouzaEastbay/CS230_Group_4_Entrepreneurism_Ethics/wiki/Youtube-Presentation)
+[Youtube Presentation](https://github.com/NsouzaEastbay/CS230_Group_4_Entrepreneurism_Ethics/wiki/Youtube-Presentation)
