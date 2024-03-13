@@ -5,6 +5,9 @@
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 ## C.1: OKRs: 
+OKR 1: 
+OKR 2:
+OKR 3:
 
 ## C.2: Metrics:
 
