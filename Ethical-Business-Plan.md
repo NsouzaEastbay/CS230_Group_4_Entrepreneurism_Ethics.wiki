@@ -1,4 +1,4 @@
-# A. Company Name:
+# A. Company Name: AutoPilot
 
 # B. Long-Term Vision Statement:
 
