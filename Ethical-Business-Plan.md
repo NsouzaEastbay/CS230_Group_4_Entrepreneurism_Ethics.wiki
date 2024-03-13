@@ -26,6 +26,9 @@ OKR 1:
 OKR 2:
 
 OKR 3:
+Sample Size: The larger amount of data that we feed the system the more likely it is to encounter a situation that it has been taught how to react to which makes it less likely to make a decision counter to how humans would react.
+Sampling Bias: To give the AI an idea of how it needs to react to a situation it needs data to base its choices on which need to come from actual humans. If the group has some bias towards one choice or another the AI will adapt that tendency.
+
 
 ## C.4: Ethical Safeguards:
 OKR 1:
