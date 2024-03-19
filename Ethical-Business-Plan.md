@@ -37,3 +37,5 @@ The algorithm will be measured by how well it performs in a test designed specif
 ### OKR 2:
 
 ### OKR 3:
+* Sample Size: Knowing not every combination of factors can be accounted the tests will take 100 of the most likely scenarios that a car may be in which includes what to do when a failure of on-board systems occur, and the AI must make the choice of who to prioritize while still keeping any potential passengers from not wanting to give it a chance due to the results.
+* Sampling Bias: To get the greatest range of different moral situations the data must be collected from 500 points from each of 10 different age brackets. Those brackets are ages 16-21, 22-27, 28-33, 34-39,40-45,46-51,52-57,58-63,64-69, and 70+. While we could go further to break up seventy plus as a category as at that point it would become more difficult to find active drivers that could be used for sampling. This decision was made due to the effects that age has on the ability to drive. 
