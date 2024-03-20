@@ -15,7 +15,8 @@
 ## C.2: Metrics:
 ### OKR 1:
 
-### OKR 2: Passenger safety will be measured by how many mistakes and accidents occur during the testing stage before this technology even ships out to customers. Through extensive testing we can make sure that safety is ensured. Once this technology is put into practice we can then measure the number of accidents and/or mistakes that happen and if it exceeds a certain amount we would know that changes definitely need to be made.
+### OKR 2: 
+Passenger safety will be measured by how many mistakes and accidents occur during the testing stage before this technology even ships out to customers. Through extensive testing we can make sure that safety is ensured. Once this technology is put into practice we can then measure the number of accidents and/or mistakes that happen and if it exceeds a certain amount we would know that changes definitely need to be made.
 
 ### OKR 3: 
 The algorithm will be measured by how well it performs in a test designed specifically to test what it would do in situations where one or more lives are at risk. Since this test will be more of a spectrum the AI's score on this test will be decided based on the percentage of people given the same test that it aligns with. If the majority of people tested give an answer similar to the AI, it will be given one point. An answer in the minority will yield -1 points and if the human participates are split down the middle no points will be awarded.
