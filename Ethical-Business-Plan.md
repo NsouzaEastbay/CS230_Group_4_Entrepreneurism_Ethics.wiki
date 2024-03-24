@@ -5,7 +5,7 @@
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 
 ## C.1: OKRs: 
-### OKR 1: 
+### OKR 1: Recognize what is part of the road
 
 ### OKR 2: Ensure passenger safety by keeping accidents and mistakes to an absolute minimum.
 
@@ -14,6 +14,7 @@
 
 ## C.2: Metrics:
 ### OKR 1:
+Passenger safety will depend on clearly defining well marked boundaries on either side of the road. Both ends of the paved road will be clearly highlighted with paint and a division line between incoming and outgoing traffic will be clearly marked and highlighted in a way that it is visible during day and night time. Any bumps or crosswalks will be clearly highlights. All intersections without traffic lights will have clearly marked "STOP" signs. Any object on the road either humans, animals or any debris will have to be detected and warned against.
 
 ### OKR 2: 
 Passenger safety will be measured by how many mistakes and accidents occur during the testing stage before this technology even ships out to customers. Through extensive testing we can make sure that safety is ensured. Once this technology is put into practice we can then measure the number of accidents and/or mistakes that happen and if it exceeds a certain amount we would know that changes definitely need to be made.
