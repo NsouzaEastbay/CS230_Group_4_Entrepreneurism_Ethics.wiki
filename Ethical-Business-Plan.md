@@ -25,6 +25,8 @@ The algorithm will be measured by how well it performs in a test designed specif
 
 ## C.3: Ethical Impact(s)/Issue(s):
 ### OKR 1:
+* Safety: Defining the boundaries on both sides of the road by making sure that there are cameras watching over each intersection. The manufacturers can make sure that said boundaries are bright enough during the night.
+* Responsibility: If said mistakes do happen the people that can be responsible are either the people that made the boundaries or drivers who choose to disobey them.
 
 ### OKR 2:
 * Privacy: To accurately measure accidents and mistakes that happen, we would need data from the passenger which can raise some issues about privacy and whether or not the user is comfortable sharing their data such as their location.
@@ -38,6 +40,8 @@ The algorithm will be measured by how well it performs in a test designed specif
 
 ## C.4: Ethical Safeguards:
 ### OKR 1:
+* Safety: To make sure that the boundaries are safe and secure to crossover the construction workers would make sure to measure each intersection and see which signs would work best.
+* Responsibility: If a passenger fails to recognize the different parts of the road and cause accidents their license would be taken away for a long time before they are able to drive again, or if the boundaries weren't clear enough the person who made them would fix and improve on them.
 
 ### OKR 2:
 * Privacy: To safeguard a passengers safety we can keep data local to the car and rely on the users to report any mistakes or accidents that occur.
