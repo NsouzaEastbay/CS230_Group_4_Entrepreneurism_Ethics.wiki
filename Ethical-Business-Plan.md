@@ -1,6 +1,8 @@
 # A. Company Name: AutoPilot
 
 # B. Long-Term Vision Statement:
+Our goals are to develop AI to improve the perception, decision-making, and controls for self-driving cars. We also prioritize the safety of clients and reduce the number of overall traffic collisions and we strive to optimize energy efficiency of how AI drives the cars in order to use less fuel. Our idea originated from the need to automate necessary functions of everyday life such as driving. In order to do that, one of the first steps was to create an AI that would be able to make quick decisions and identify traffic signs, lights, objects, and other vehicles just as a driver would. The AI would also focus on client safety. Our purpose is to develop revolutionary AI technology such that it is able to allow for safe and energy efficient self-driving cars. Our values would be innovation, safety, integrity, accessibility, and sustainability. Our mission would be to revolutionize the way of driving by creating new driving technology that would allow it to be automated. This way it would be safer on the road, create less traffic congestion, and improve the quality of life for society. How can we ensure the safety and reliability of our product to keep our clients and roads safe?
+How can we optimize the AI’s capabilities and energy efficiency for all vehicles using our AI?
 
 # C. Strategy with Ethical Impacts AND Ethical Safeguards
 
